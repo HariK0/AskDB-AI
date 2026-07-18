@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.DS_Store
+node_modules/
+dist/
+build/
+*.exe
+ngrok
+# Exclude scripts with secrets
+upload_to_aiven.py
+create_users_table.py
+verify_aiven.py

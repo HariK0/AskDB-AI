@@ -1,0 +1,15 @@
+langchain
+python-dotenv
+streamlit
+tiktoken
+protobuf
+langchain_experimental
+mysql-connector-python
+pymysql
+sentence-transformers
+langchain-openai
+faiss-cpu
+gunicorn
+requests
+flask
+flask-cors
