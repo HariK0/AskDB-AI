@@ -777,7 +777,7 @@ This project is for educational purposes.
 
 ## 👨‍💻 Author
 
-**G Pavan**
+**C Hari Kiran**
 
 ---
 
